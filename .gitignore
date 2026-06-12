@@ -43,3 +43,5 @@ dev-dist/
 
 # Testing
 coverage/
+# Ferment system files
+.kimchi/
